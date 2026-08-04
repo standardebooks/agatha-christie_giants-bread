@@ -37,7 +37,7 @@
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008101437</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>The genesis of a monumental piece of music is described in the life of its composer.</dc:abstract>
+		<meta property="schema:abstract">The genesis of a monumental piece of music is described in the life of its composer.</meta>
 		<dc:description>
 			&lt;p&gt;Vernon Deyre lives with his parents, Nurse, and a selection of imaginary friends including the enigmatic Mr. Green, at the Deyre’s ancestral home of Abbots Puissants. As he grows, his nebulous fears crystallize into more specific forms, most notably in the Beast: a terrifying piano that symbolizes the way music makes him feel.&lt;/p&gt;
 			&lt;p&gt;His early inability to engage with music stems from the lack of his hearing the &lt;em&gt;right&lt;/em&gt; kind of music, as a later experience at a concert makes very clear. This Titanic Concert triggers an epiphany and sets Vernon on a new life path that will sweep his friends along with him, regardless of their own needs.&lt;/p&gt;
